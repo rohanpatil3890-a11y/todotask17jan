@@ -1,0 +1,17 @@
+<div class="card p-3">
+    <form #tododForm="ngForm" (ngSubmit)="onAdd()">
+        <div class="form-group">
+            <label for="Title">Todo</label>
+            <input ngModel name="name" #name="ngModel" type="text" class="form-control">
+            
+        </div>
+        
+            <button *ngIf="!inisEditMode" class="btn btn-block btn-primary">Add Todo</button>
+            <button
+            
+            *ngIf="inisEditMode"
+            (click)="onUpdate()"
+            type="button" class="btn btn-block btn-primary">update Todo</button>
+        
+    </form>
+</div>
